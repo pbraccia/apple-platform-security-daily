@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "WidgetKit enables app widgets and Apple Watch complications that may display sensitive information in prominent locations including the Lock Screen and Always On display. Developers apply Data Protection entitlements to widget extensions – using NSFileProtectionComplete or NSFileProtectionCompleteUnlessOpen – causing WidgetKit to render placeholder content instead of actual data when the device is locked. Users can independently configure Lock Screen widget visibility in Settings. On Apple Watch, Hide Sensitive Complications globally redacts complication data during Always On mode. Developers must implement the redacted(reason:) callback to supply appropriate placeholder views for privacy-sensitive widget content.",
-      "chapter" : "Developer kit security",
-      "date" : "2026-11-27",
-      "keywords" : [
-        "NSFileProtectionComplete",
-        "Lock Screen widget",
-        "Always On",
-        "redacted callback",
-        "Data Protection entitlement"
-      ],
-      "section" : "WidgetKit security"
-    },
-    {
       "blurb" : "Apple platforms support enterprise-grade VPN through IKEv2\/IPsec and TLS-based protocols via the Network Extension framework, with legacy L2TP\/IPsec compatibility for older infrastructure. Per-app VPN routes only specific app traffic through the corporate tunnel, reducing unnecessary network overhead while allowing personal apps to access the internet directly. Always On VPN, configured via MDM, maintains a permanent tunnel to corporate infrastructure reconnecting transparently after network changes without user interaction. VPN configurations and credentials are stored in the device Keychain and delivered in CMS-encrypted MDM payloads, preventing credential exposure during provisioning.",
       "chapter" : "Network security",
       "date" : "2026-11-28",
@@ -103,6 +90,19 @@
         "entitlements"
       ],
       "section" : "App code signing process"
+    },
+    {
+      "blurb" : "At runtime, Apple operating systems enforce multiple layers of OS integrity protection. Kernel Integrity Protection (KIP) on Apple silicon prevents unauthorized modification of kernel code and data at runtime. Code signing is required for all executable code, with AMFI verifying developer signatures and Apple-issued entitlements before allowing code to execute. Address Space Layout Randomization (ASLR), non-executable memory pages, and Pointer Authentication Codes (PAC) defend against memory corruption exploitation. On macOS, System Integrity Protection restricts root-level modification of protected system directories, maintaining OS integrity even if an attacker obtains administrative privileges.",
+      "chapter" : "System security",
+      "date" : "2026-12-05",
+      "keywords" : [
+        "KIP",
+        "PAC",
+        "ASLR",
+        "SIP",
+        "AMFI"
+      ],
+      "section" : "Operating system integrity"
     }
   ]
 }
