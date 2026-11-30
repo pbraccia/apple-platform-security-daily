@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Apple platforms support enterprise-grade VPN through IKEv2\/IPsec and TLS-based protocols via the Network Extension framework, with legacy L2TP\/IPsec compatibility for older infrastructure. Per-app VPN routes only specific app traffic through the corporate tunnel, reducing unnecessary network overhead while allowing personal apps to access the internet directly. Always On VPN, configured via MDM, maintains a permanent tunnel to corporate infrastructure reconnecting transparently after network changes without user interaction. VPN configurations and credentials are stored in the device Keychain and delivered in CMS-encrypted MDM payloads, preventing credential exposure during provisioning.",
-      "chapter" : "Network security",
-      "date" : "2026-11-28",
-      "keywords" : [
-        "IKEv2\/IPsec",
-        "per-app VPN",
-        "Always On VPN",
-        "Network Extension",
-        "MDM provisioning"
-      ],
-      "section" : "VPN security"
-    },
-    {
       "blurb" : "iCloud protects account data with encryption in transit and at rest, account authentication, and service-specific security designs. Depending on the data type and a user's settings, Apple may hold the keys needed to operate a service or the data may be end-to-end encrypted so only trusted devices can decrypt it. Features such as Advanced Data Protection extend end-to-end encryption to more categories of iCloud data, while recovery, sharing, backup, and web access are designed to balance availability with user control and privacy.",
       "chapter" : "Services security",
       "date" : "2026-11-29",
@@ -103,6 +90,19 @@
         "AMFI"
       ],
       "section" : "Operating system integrity"
+    },
+    {
+      "blurb" : "MacBook Neo combines system software and dedicated silicon elements within A18 Pro to provide additional security for the camera feed. The architecture is designed to prevent any untrusted software – even with root or kernel privileges in macOS – from engaging the camera without also visibly lighting the on-screen camera indicator light.",
+      "chapter" : "Hardware security and biometrics",
+      "date" : "2026-12-06",
+      "keywords" : [
+        "camera",
+        "indicator light",
+        "silicon",
+        "privacy",
+        "kernel"
+      ],
+      "section" : "Mac on-screen camera indicator light"
     }
   ]
 }

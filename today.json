@@ -1,13 +1,13 @@
 {
-  "blurb" : "iCloud protects account data with encryption in transit and at rest, account authentication, and service-specific security designs. Depending on the data type and a user's settings, Apple may hold the keys needed to operate a service or the data may be end-to-end encrypted so only trusted devices can decrypt it. Features such as Advanced Data Protection extend end-to-end encryption to more categories of iCloud data, while recovery, sharing, backup, and web access are designed to balance availability with user control and privacy.",
-  "chapter" : "Services security",
-  "date" : "2026-11-29",
+  "blurb" : "HomeKit secures smart home device communication using the Home Accessory Protocol with Ed25519 signatures and Curve25519 ECDH for pairing and session key establishment. The Matter smart home standard uses SPAKE2+ for device commissioning, with ongoing communication secured by AES-128-CCM. Home configuration and automation data is stored in CloudKit using end-to-end encryption, accessible only to the user's enrolled devices. Remote access passes through Apple's infrastructure as ciphertext Apple cannot decrypt. Shared home access uses per-user cryptographic identities, and guest access is scoped to specific accessories via cryptographically bound access-controlled invitations.",
+  "chapter" : "Developer kit security",
+  "date" : "2026-11-30",
   "keywords" : [
-    "iCloud",
-    "end-to-end encryption",
-    "Advanced Data Protection",
-    "Apple Account",
-    "recovery"
+    "HAP",
+    "Ed25519",
+    "Matter",
+    "SPAKE2+",
+    "CloudKit E2E"
   ],
-  "section" : "iCloud"
+  "section" : "HomeKit security"
 }
