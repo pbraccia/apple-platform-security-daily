@@ -1,13 +1,13 @@
 {
-  "blurb" : "HomeKit secures smart home device communication using the Home Accessory Protocol with Ed25519 signatures and Curve25519 ECDH for pairing and session key establishment. The Matter smart home standard uses SPAKE2+ for device commissioning, with ongoing communication secured by AES-128-CCM. Home configuration and automation data is stored in CloudKit using end-to-end encryption, accessible only to the user's enrolled devices. Remote access passes through Apple's infrastructure as ciphertext Apple cannot decrypt. Shared home access uses per-user cryptographic identities, and guest access is scoped to specific accessories via cryptographically bound access-controlled invitations.",
-  "chapter" : "Developer kit security",
-  "date" : "2026-11-30",
+  "blurb" : "Optic ID (visionOS), Face ID, and Touch ID enable fast, secure biometric authentication by storing enrolled templates exclusively within the Secure Enclave, encrypted with a key derived from the device UID. Raw biometric data never leaves the Secure Enclave and is never transmitted to Apple or backed up. Authentication results are returned to the application processor only as a cryptographic assertion. A spoof probability below 1-in-1,000,000 for Face ID and built-in liveness detection protect against fraudulent authentication attempts using photographs or physical replicas.",
+  "chapter" : "Hardware security and biometrics",
+  "date" : "2026-12-01",
   "keywords" : [
-    "HAP",
-    "Ed25519",
-    "Matter",
-    "SPAKE2+",
-    "CloudKit E2E"
+    "Secure Enclave",
+    "biometric template",
+    "liveness detection",
+    "Optic ID",
+    "Face ID"
   ],
-  "section" : "HomeKit security"
+  "section" : "Optic ID, Face ID, and Touch ID"
 }

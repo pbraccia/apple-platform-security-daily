@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "iCloud protects account data with encryption in transit and at rest, account authentication, and service-specific security designs. Depending on the data type and a user's settings, Apple may hold the keys needed to operate a service or the data may be end-to-end encrypted so only trusted devices can decrypt it. Features such as Advanced Data Protection extend end-to-end encryption to more categories of iCloud data, while recovery, sharing, backup, and web access are designed to balance availability with user control and privacy.",
-      "chapter" : "Services security",
-      "date" : "2026-11-29",
-      "keywords" : [
-        "iCloud",
-        "end-to-end encryption",
-        "Advanced Data Protection",
-        "Apple Account",
-        "recovery"
-      ],
-      "section" : "iCloud"
-    },
-    {
       "blurb" : "HomeKit secures smart home device communication using the Home Accessory Protocol with Ed25519 signatures and Curve25519 ECDH for pairing and session key establishment. The Matter smart home standard uses SPAKE2+ for device commissioning, with ongoing communication secured by AES-128-CCM. Home configuration and automation data is stored in CloudKit using end-to-end encryption, accessible only to the user's enrolled devices. Remote access passes through Apple's infrastructure as ciphertext Apple cannot decrypt. Shared home access uses per-user cryptographic identities, and guest access is scoped to specific accessories via cryptographically bound access-controlled invitations.",
       "chapter" : "Developer kit security",
       "date" : "2026-11-30",
@@ -103,6 +90,19 @@
         "kernel"
       ],
       "section" : "Mac on-screen camera indicator light"
+    },
+    {
+      "blurb" : "Express Cards allow Apple Pay and Apple Wallet credentials to function in a low-power mode without Face ID, Touch ID, or passcode authentication – supporting transit cards, hotel room keys, and student IDs. The Secure Element maintains a dedicated power reserve so Express Card transactions remain possible even when the iPhone battery is depleted. To prevent unauthorized large-value payments, Express Mode is restricted to specific card types that issuers explicitly configure, and Apple imposes transaction limits on eligible card categories to bound the risk of unauthorized use when authentication is bypassed.",
+      "chapter" : "Hardware security and biometrics",
+      "date" : "2026-12-07",
+      "keywords" : [
+        "Express Mode",
+        "Secure Element",
+        "power reserve",
+        "transit card",
+        "contactless"
+      ],
+      "section" : "Express Cards with power reserve"
     }
   ]
 }
