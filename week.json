@@ -1,32 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Optic ID (visionOS), Face ID, and Touch ID enable fast, secure biometric authentication by storing enrolled templates exclusively within the Secure Enclave, encrypted with a key derived from the device UID. Raw biometric data never leaves the Secure Enclave and is never transmitted to Apple or backed up. Authentication results are returned to the application processor only as a cryptographic assertion. A spoof probability below 1-in-1,000,000 for Face ID and built-in liveness detection protect against fraudulent authentication attempts using photographs or physical replicas.",
-      "chapter" : "Hardware security and biometrics",
-      "date" : "2026-12-01",
-      "keywords" : [
-        "Secure Enclave",
-        "biometric template",
-        "liveness detection",
-        "Optic ID",
-        "Face ID"
-      ],
-      "section" : "Optic ID, Face ID, and Touch ID"
-    },
-    {
-      "blurb" : "The Secure Enclave is a dedicated security coprocessor embedded in Apple SoCs, running sepOS – an Apple-customized L4 microkernel. It has its own encrypted memory, hardware TRNG, AES engine, and PKA, and communicates with the application processor only through a tightly restricted interrupt-driven mailbox. The Secure Enclave manages biometric template processing, wraps Data Protection class keys with device UID-derived material, and performs Sealed Key Protection (SKP) to bind encryption keys to measurements of system software. No code outside the Secure Enclave can access its raw private key material.",
-      "chapter" : "Hardware security and biometrics",
-      "date" : "2026-12-02",
-      "keywords" : [
-        "sepOS",
-        "SKP",
-        "UID",
-        "mailbox interface",
-        "key wrapping"
-      ],
-      "section" : "The Secure Enclave"
-    },
-    {
       "blurb" : "The Apple MDM protocol operates over HTTPS with TLS mutual authentication, using Apple Push Notification service to wake devices and trigger check-ins with the MDM server – no confidential data traverses APNs itself. Configuration profiles are XML or JSON structures encrypted using CMS with AES-128. Managed Device Attestation uses the Secure Enclave and ACME protocol to generate hardware-bound ECDSA keys (P-256 or P-384) that cryptographically attest device identity, OS version, and security posture to MDM servers, verified against the Apple Enterprise Attestation Root CA. This prevents compromised or impersonating devices from falsely representing their configuration or enrollment status.",
       "chapter" : "Secure device management",
       "date" : "2026-12-03",
@@ -103,6 +77,32 @@
         "Boot ROM"
       ],
       "section" : "Hardware security overview"
+    },
+    {
+      "blurb" : "Apple Messages for Business enables organizations to communicate with customers through iMessage-based channels while maintaining verifiable business identity. Business identities are authenticated by Apple through a registration and verification process, with certified businesses displayed with a verified badge in the Messages interface. Customer interactions are protected by iMessage's end-to-end encryption with an added authentication layer for the business entity. The platform integrates with Apple Pay for secure in-conversation transactions and uses the Apple Identity Service to verify both customer device identity and the legitimacy of the business messaging endpoint.",
+      "chapter" : "Services security",
+      "date" : "2026-12-09",
+      "keywords" : [
+        "business identity",
+        "verified badge",
+        "iMessage E2E",
+        "IDS",
+        "Apple Pay integration"
+      ],
+      "section" : "Secure Apple Messages for Business"
+    },
+    {
+      "blurb" : "Device passcodes are the foundation of iOS, iPadOS, and watchOS data security. A user's passcode is combined with the device's hardware UID using PBKDF2-AES tangling performed exclusively in the Secure Enclave, producing a passcode-derived key (PDK) that wraps Data Protection class keys. This tangling ensures brute-force attacks must occur on the specific device, subject to mandatory hardware-enforced delays between attempts that escalate from milliseconds to hours. The secure nonvolatile storage component provides anti-replay protection, preventing backup-and-restore techniques from defeating attempt counters. Devices can be configured to erase after ten failed attempts.",
+      "chapter" : "Encryption and Data Protection",
+      "date" : "2026-12-10",
+      "keywords" : [
+        "PBKDF2",
+        "PDK",
+        "UID tangling",
+        "anti-replay",
+        "attempt throttling"
+      ],
+      "section" : "Passcodes and passwords"
     }
   ]
 }
