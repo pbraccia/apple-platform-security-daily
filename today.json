@@ -1,13 +1,13 @@
 {
-  "blurb" : "App code signing requires developers to obtain a signing certificate from Apple and use it to cryptographically sign all executable binaries and resources before distribution. On iOS and iPadOS, the AMFI kernel extension verifies the signature and entitlements of every app at launch, rejecting unsigned or improperly signed code. Provisioning profiles, signed by Apple, scope the capabilities an app may use and restrict which devices can run development builds. Apps distributed via the App Store are additionally signed by Apple with a distribution signature, providing an Apple-attested chain of trust from developer certificate through to device installation.",
-  "chapter" : "App security",
-  "date" : "2026-12-04",
+  "blurb" : "At runtime, Apple operating systems enforce multiple layers of OS integrity protection. Kernel Integrity Protection (KIP) on Apple silicon prevents unauthorized modification of kernel code and data at runtime. Code signing is required for all executable code, with AMFI verifying developer signatures and Apple-issued entitlements before allowing code to execute. Address Space Layout Randomization (ASLR), non-executable memory pages, and Pointer Authentication Codes (PAC) defend against memory corruption exploitation. On macOS, System Integrity Protection restricts root-level modification of protected system directories, maintaining OS integrity even if an attacker obtains administrative privileges.",
+  "chapter" : "System security",
+  "date" : "2026-12-05",
   "keywords" : [
-    "AMFI",
-    "provisioning profile",
-    "developer certificate",
-    "distribution signature",
-    "entitlements"
+    "KIP",
+    "PAC",
+    "ASLR",
+    "SIP",
+    "AMFI"
   ],
-  "section" : "App code signing process"
+  "section" : "Operating system integrity"
 }

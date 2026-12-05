@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "The Apple MDM protocol operates over HTTPS with TLS mutual authentication, using Apple Push Notification service to wake devices and trigger check-ins with the MDM server – no confidential data traverses APNs itself. Configuration profiles are XML or JSON structures encrypted using CMS with AES-128. Managed Device Attestation uses the Secure Enclave and ACME protocol to generate hardware-bound ECDSA keys (P-256 or P-384) that cryptographically attest device identity, OS version, and security posture to MDM servers, verified against the Apple Enterprise Attestation Root CA. This prevents compromised or impersonating devices from falsely representing their configuration or enrollment status.",
-      "chapter" : "Secure device management",
-      "date" : "2026-12-03",
-      "keywords" : [
-        "MDM protocol",
-        "APNs",
-        "CMS encryption",
-        "Managed Device Attestation",
-        "ACME"
-      ],
-      "section" : "Device management"
-    },
-    {
       "blurb" : "App code signing requires developers to obtain a signing certificate from Apple and use it to cryptographically sign all executable binaries and resources before distribution. On iOS and iPadOS, the AMFI kernel extension verifies the signature and entitlements of every app at launch, rejecting unsigned or improperly signed code. Provisioning profiles, signed by Apple, scope the capabilities an app may use and restrict which devices can run development builds. Apps distributed via the App Store are additionally signed by Apple with a distribution signature, providing an Apple-attested chain of trust from developer certificate through to device installation.",
       "chapter" : "App security",
       "date" : "2026-12-04",
@@ -103,6 +90,19 @@
         "attempt throttling"
       ],
       "section" : "Passcodes and passwords"
+    },
+    {
+      "blurb" : "watchOS implements the same hardware-rooted secure boot chain used by other Apple platforms, with each boot stage cryptographically verified before execution. The Apple Watch Secure Enclave manages biometric keys and Data Protection class keys analogously to iPhone. OTA software updates are cryptographically verified using System Software Authorization before installation. The watchOS pairing security model binds the watch cryptographically to a specific iPhone using a shared symmetric key established during pairing, ensuring that data exchanged between iPhone and Apple Watch over Bluetooth uses authenticated and encrypted channels.",
+      "chapter" : "System security",
+      "date" : "2026-12-11",
+      "keywords" : [
+        "watchOS",
+        "secure boot",
+        "Secure Enclave",
+        "SSA",
+        "Bluetooth pairing"
+      ],
+      "section" : "System security for watchOS"
     }
   ]
 }
