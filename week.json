@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "App code signing requires developers to obtain a signing certificate from Apple and use it to cryptographically sign all executable binaries and resources before distribution. On iOS and iPadOS, the AMFI kernel extension verifies the signature and entitlements of every app at launch, rejecting unsigned or improperly signed code. Provisioning profiles, signed by Apple, scope the capabilities an app may use and restrict which devices can run development builds. Apps distributed via the App Store are additionally signed by Apple with a distribution signature, providing an Apple-attested chain of trust from developer certificate through to device installation.",
-      "chapter" : "App security",
-      "date" : "2026-12-04",
-      "keywords" : [
-        "AMFI",
-        "provisioning profile",
-        "developer certificate",
-        "distribution signature",
-        "entitlements"
-      ],
-      "section" : "App code signing process"
-    },
-    {
       "blurb" : "At runtime, Apple operating systems enforce multiple layers of OS integrity protection. Kernel Integrity Protection (KIP) on Apple silicon prevents unauthorized modification of kernel code and data at runtime. Code signing is required for all executable code, with AMFI verifying developer signatures and Apple-issued entitlements before allowing code to execute. Address Space Layout Randomization (ASLR), non-executable memory pages, and Pointer Authentication Codes (PAC) defend against memory corruption exploitation. On macOS, System Integrity Protection restricts root-level modification of protected system directories, maintaining OS integrity even if an attacker obtains administrative privileges.",
       "chapter" : "System security",
       "date" : "2026-12-05",
@@ -103,6 +90,19 @@
         "Bluetooth pairing"
       ],
       "section" : "System security for watchOS"
+    },
+    {
+      "blurb" : "AirDrop uses Bluetooth Low Energy for device discovery and peer-to-peer Wi-Fi for file transfer, with TLS providing mutual authentication and encryption for the data transfer channel. Discovery employs hash-based contact matching: devices advertise a hash of their phone number and email address, and a receiving device checks whether the sender's hash matches any of its contacts. In Contacts Only mode, mutual authentication requires both parties to be in each other's contacts before identity is revealed. AirDrop transfers occur over an isolated peer-to-peer Wi-Fi network requiring no internet connection or access point association.",
+      "chapter" : "Network security",
+      "date" : "2026-12-12",
+      "keywords" : [
+        "BLE discovery",
+        "contact hash",
+        "peer-to-peer Wi-Fi",
+        "TLS mutual auth",
+        "AirDrop"
+      ],
+      "section" : "AirDrop security"
     }
   ]
 }
