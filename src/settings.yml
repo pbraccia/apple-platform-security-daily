@@ -1,0 +1,27 @@
+---
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'yes'
+static_data: ''
+polling_verb: get
+framework_version: 3.4.4
+serverless_language: ''
+refresh_interval_floor: ''
+polling_url: https://raw.githubusercontent.com/pbraccia/apple-platform-security-daily/refs/heads/main/week.json
+polling_headers: ''
+polling_body: ''
+id: 257916
+oauth_enabled: 'false'
+oauth_pkce_enabled: 'no'
+custom_fields:
+- keyname: doesnt_matter
+  name: About This Plugin
+  category: programming,education
+  field_type: author_bio
+  description: A daily topic from Apple's Platform Security Guide, right on your TRMNL. Each summary is AI-generated from the guide, so check Apple's original before relying on it. Sources and code are on GitHub.
+  github_url: https://github.com/pbraccia/apple-platform-security-daily
+  learn_more_url: https://braccia.org/?ref=trmnl-apple-security
+  email_address: peter@braccia.org
+name: Apple Platform Security Daily
+description: Apple security, one topic a day
+refresh_interval: 240

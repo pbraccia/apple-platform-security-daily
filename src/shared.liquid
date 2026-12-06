@@ -1,0 +1,14 @@
+{% assign _default_name = "Apple Platform Security Daily" %}
+{% assign _long_name = "Apple Platform Security Daily" %}
+{% assign _short_name = "Platform Security Daily" %}
+
+{% comment %}Pick the blurb for this device's own date: week.json has a range of days, and the UTC offset turns the current time into a local date.{% endcomment %}
+{% assign local_date = trmnl.system.timestamp_utc | plus: trmnl.user.utc_offset | date: "%Y-%m-%d" %}
+{% assign entry = days | where: "date", local_date | first %}
+{% unless entry %}{% assign entry = days[1] %}{% endunless %}
+
+{% if trmnl.plugin_settings.instance_name != _default_name %}
+{% assign instance_name = trmnl.plugin_settings.instance_name %}
+{% assign _long_name = instance_name %}
+{% assign _short_name = instance_name %}
+{% endif %}
