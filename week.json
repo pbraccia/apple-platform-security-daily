@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "At runtime, Apple operating systems enforce multiple layers of OS integrity protection. Kernel Integrity Protection (KIP) on Apple silicon prevents unauthorized modification of kernel code and data at runtime. Code signing is required for all executable code, with AMFI verifying developer signatures and Apple-issued entitlements before allowing code to execute. Address Space Layout Randomization (ASLR), non-executable memory pages, and Pointer Authentication Codes (PAC) defend against memory corruption exploitation. On macOS, System Integrity Protection restricts root-level modification of protected system directories, maintaining OS integrity even if an attacker obtains administrative privileges.",
-      "chapter" : "System security",
-      "date" : "2026-12-05",
-      "keywords" : [
-        "KIP",
-        "PAC",
-        "ASLR",
-        "SIP",
-        "AMFI"
-      ],
-      "section" : "Operating system integrity"
-    },
-    {
       "blurb" : "MacBook Neo combines system software and dedicated silicon elements within A18 Pro to provide additional security for the camera feed. The architecture is designed to prevent any untrusted software – even with root or kernel privileges in macOS – from engaging the camera without also visibly lighting the on-screen camera indicator light.",
       "chapter" : "Hardware security and biometrics",
       "date" : "2026-12-06",
@@ -103,6 +90,19 @@
         "AirDrop"
       ],
       "section" : "AirDrop security"
+    },
+    {
+      "blurb" : "ARKit enables augmented reality experiences using the device camera, motion sensors, and LiDAR scanner, with privacy protections enforced at the framework level. Camera access requires explicit user authorization through TCC, and raw camera frames are processed by a system-managed ARKit service rather than being directly exposed to third-party app code. World map data, scene geometry, and tracked feature points are processed and retained on-device with no automatic transmission to Apple or third-party servers. The face tracking API for TrueDepth camera data carries additional entitlement requirements, restricting access to approved use cases and preventing misuse for covert biometric identification.",
+      "chapter" : "Developer kit security",
+      "date" : "2026-12-13",
+      "keywords" : [
+        "TCC camera permission",
+        "on-device processing",
+        "TrueDepth entitlement",
+        "world tracking",
+        "LiDAR"
+      ],
+      "section" : "ARKit security"
     }
   ]
 }
