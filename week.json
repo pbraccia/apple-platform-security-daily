@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "MacBook Neo combines system software and dedicated silicon elements within A18 Pro to provide additional security for the camera feed. The architecture is designed to prevent any untrusted software – even with root or kernel privileges in macOS – from engaging the camera without also visibly lighting the on-screen camera indicator light.",
-      "chapter" : "Hardware security and biometrics",
-      "date" : "2026-12-06",
-      "keywords" : [
-        "camera",
-        "indicator light",
-        "silicon",
-        "privacy",
-        "kernel"
-      ],
-      "section" : "Mac on-screen camera indicator light"
-    },
-    {
       "blurb" : "Express Cards allow Apple Pay and Apple Wallet credentials to function in a low-power mode without Face ID, Touch ID, or passcode authentication – supporting transit cards, hotel room keys, and student IDs. The Secure Element maintains a dedicated power reserve so Express Card transactions remain possible even when the iPhone battery is depleted. To prevent unauthorized large-value payments, Express Mode is restricted to specific card types that issuers explicitly configure, and Apple imposes transaction limits on eligible card categories to bound the risk of unauthorized use when authentication is bypassed.",
       "chapter" : "Hardware security and biometrics",
       "date" : "2026-12-07",
@@ -103,6 +90,19 @@
         "LiDAR"
       ],
       "section" : "ARKit security"
+    },
+    {
+      "blurb" : "Digital signing and encryption underpin trust throughout Apple platforms. All executable code must be signed with a certificate issued by Apple through its developer program; the XNU kernel enforces code signing at execution time via AMFI. Firmware, OS images, and boot components use RSA or ECDSA signatures verified during the boot chain. For user data, S\/MIME support in Mail enables signed and encrypted email using standard PKI certificates. Apple enforces Certificate Transparency to detect misissued TLS certificates, and all App Store submissions are re-signed by Apple after notarization to provide an Apple-attested distribution chain.",
+      "chapter" : "Encryption and Data Protection",
+      "date" : "2026-12-14",
+      "keywords" : [
+        "code signing",
+        "ECDSA",
+        "S\/MIME",
+        "Certificate Transparency",
+        "notarization"
+      ],
+      "section" : "Digital signing and encryption"
     }
   ]
 }
