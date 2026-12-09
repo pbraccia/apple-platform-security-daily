@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple silicon integrates dedicated security hardware – including an AES cryptographic engine, Public Key Accelerator (PKA), True Random Number Generator (TRNG), and Secure Enclave – directly on the system-on-chip. Hardware security features such as memory encryption, secure Boot ROM, and device-unique UID keys are provisioned at manufacturing time and are permanently inaccessible to software. This silicon-rooted trust model ensures cryptographic operations and key material are physically isolated from the application processor, establishing the immutable foundation upon which all higher-level platform security protections are built.",
-  "chapter" : "Hardware security and biometrics",
-  "date" : "2026-12-08",
+  "blurb" : "Apple Messages for Business enables organizations to communicate with customers through iMessage-based channels while maintaining verifiable business identity. Business identities are authenticated by Apple through a registration and verification process, with certified businesses displayed with a verified badge in the Messages interface. Customer interactions are protected by iMessage's end-to-end encryption with an added authentication layer for the business entity. The platform integrates with Apple Pay for secure in-conversation transactions and uses the Apple Identity Service to verify both customer device identity and the legitimacy of the business messaging endpoint.",
+  "chapter" : "Services security",
+  "date" : "2026-12-09",
   "keywords" : [
-    "AES engine",
-    "PKA",
-    "TRNG",
-    "UID key",
-    "Boot ROM"
+    "business identity",
+    "verified badge",
+    "iMessage E2E",
+    "IDS",
+    "Apple Pay integration"
   ],
-  "section" : "Hardware security overview"
+  "section" : "Secure Apple Messages for Business"
 }
