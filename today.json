@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple Messages for Business enables organizations to communicate with customers through iMessage-based channels while maintaining verifiable business identity. Business identities are authenticated by Apple through a registration and verification process, with certified businesses displayed with a verified badge in the Messages interface. Customer interactions are protected by iMessage's end-to-end encryption with an added authentication layer for the business entity. The platform integrates with Apple Pay for secure in-conversation transactions and uses the Apple Identity Service to verify both customer device identity and the legitimacy of the business messaging endpoint.",
-  "chapter" : "Services security",
-  "date" : "2026-12-09",
+  "blurb" : "Device passcodes are the foundation of iOS, iPadOS, and watchOS data security. A user's passcode is combined with the device's hardware UID using PBKDF2-AES tangling performed exclusively in the Secure Enclave, producing a passcode-derived key (PDK) that wraps Data Protection class keys. This tangling ensures brute-force attacks must occur on the specific device, subject to mandatory hardware-enforced delays between attempts that escalate from milliseconds to hours. The secure nonvolatile storage component provides anti-replay protection, preventing backup-and-restore techniques from defeating attempt counters. Devices can be configured to erase after ten failed attempts.",
+  "chapter" : "Encryption and Data Protection",
+  "date" : "2026-12-10",
   "keywords" : [
-    "business identity",
-    "verified badge",
-    "iMessage E2E",
-    "IDS",
-    "Apple Pay integration"
+    "PBKDF2",
+    "PDK",
+    "UID tangling",
+    "anti-replay",
+    "attempt throttling"
   ],
-  "section" : "Secure Apple Messages for Business"
+  "section" : "Passcodes and passwords"
 }
