@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Apple Messages for Business enables organizations to communicate with customers through iMessage-based channels while maintaining verifiable business identity. Business identities are authenticated by Apple through a registration and verification process, with certified businesses displayed with a verified badge in the Messages interface. Customer interactions are protected by iMessage's end-to-end encryption with an added authentication layer for the business entity. The platform integrates with Apple Pay for secure in-conversation transactions and uses the Apple Identity Service to verify both customer device identity and the legitimacy of the business messaging endpoint.",
-      "chapter" : "Services security",
-      "date" : "2026-12-09",
-      "keywords" : [
-        "business identity",
-        "verified badge",
-        "iMessage E2E",
-        "IDS",
-        "Apple Pay integration"
-      ],
-      "section" : "Secure Apple Messages for Business"
-    },
-    {
       "blurb" : "Device passcodes are the foundation of iOS, iPadOS, and watchOS data security. A user's passcode is combined with the device's hardware UID using PBKDF2-AES tangling performed exclusively in the Secure Enclave, producing a passcode-derived key (PDK) that wraps Data Protection class keys. This tangling ensures brute-force attacks must occur on the specific device, subject to mandatory hardware-enforced delays between attempts that escalate from milliseconds to hours. The secure nonvolatile storage component provides anti-replay protection, preventing backup-and-restore techniques from defeating attempt counters. Devices can be configured to erase after ten failed attempts.",
       "chapter" : "Encryption and Data Protection",
       "date" : "2026-12-10",
@@ -103,6 +90,19 @@
         "container isolation"
       ],
       "section" : "App security in iOS, iPadOS, and visionOS"
+    },
+    {
+      "blurb" : "Apple platforms support enterprise Single Sign-on through three complementary mechanisms. The Kerberos SSO extension integrates natively with Active Directory, obtaining TGTs using device certificates or user credentials and transparently presenting service tickets to Kerberos-protected resources. The Extensible SSO framework allows identity providers to deploy MDM-configured SSO extensions supporting SAML 2.0 and OpenID Connect for seamless authentication to web and native apps. Platform SSO on macOS binds local account authentication to enterprise identity provider credentials, with tokens issued by the IdP enabling unified corporate identity across all Mac sign-in contexts.",
+      "chapter" : "Network security",
+      "date" : "2026-12-17",
+      "keywords" : [
+        "Kerberos SSO",
+        "Extensible SSO",
+        "Platform SSO",
+        "SAML",
+        "OpenID Connect"
+      ],
+      "section" : "Single Sign-on security"
     }
   ]
 }

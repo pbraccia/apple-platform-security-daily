@@ -1,13 +1,13 @@
 {
-  "blurb" : "Device passcodes are the foundation of iOS, iPadOS, and watchOS data security. A user's passcode is combined with the device's hardware UID using PBKDF2-AES tangling performed exclusively in the Secure Enclave, producing a passcode-derived key (PDK) that wraps Data Protection class keys. This tangling ensures brute-force attacks must occur on the specific device, subject to mandatory hardware-enforced delays between attempts that escalate from milliseconds to hours. The secure nonvolatile storage component provides anti-replay protection, preventing backup-and-restore techniques from defeating attempt counters. Devices can be configured to erase after ten failed attempts.",
-  "chapter" : "Encryption and Data Protection",
-  "date" : "2026-12-10",
+  "blurb" : "watchOS implements the same hardware-rooted secure boot chain used by other Apple platforms, with each boot stage cryptographically verified before execution. The Apple Watch Secure Enclave manages biometric keys and Data Protection class keys analogously to iPhone. OTA software updates are cryptographically verified using System Software Authorization before installation. The watchOS pairing security model binds the watch cryptographically to a specific iPhone using a shared symmetric key established during pairing, ensuring that data exchanged between iPhone and Apple Watch over Bluetooth uses authenticated and encrypted channels.",
+  "chapter" : "System security",
+  "date" : "2026-12-11",
   "keywords" : [
-    "PBKDF2",
-    "PDK",
-    "UID tangling",
-    "anti-replay",
-    "attempt throttling"
+    "watchOS",
+    "secure boot",
+    "Secure Enclave",
+    "SSA",
+    "Bluetooth pairing"
   ],
-  "section" : "Passcodes and passwords"
+  "section" : "System security for watchOS"
 }
