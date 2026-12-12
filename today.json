@@ -1,13 +1,13 @@
 {
-  "blurb" : "watchOS implements the same hardware-rooted secure boot chain used by other Apple platforms, with each boot stage cryptographically verified before execution. The Apple Watch Secure Enclave manages biometric keys and Data Protection class keys analogously to iPhone. OTA software updates are cryptographically verified using System Software Authorization before installation. The watchOS pairing security model binds the watch cryptographically to a specific iPhone using a shared symmetric key established during pairing, ensuring that data exchanged between iPhone and Apple Watch over Bluetooth uses authenticated and encrypted channels.",
-  "chapter" : "System security",
-  "date" : "2026-12-11",
+  "blurb" : "AirDrop uses Bluetooth Low Energy for device discovery and peer-to-peer Wi-Fi for file transfer, with TLS providing mutual authentication and encryption for the data transfer channel. Discovery employs hash-based contact matching: devices advertise a hash of their phone number and email address, and a receiving device checks whether the sender's hash matches any of its contacts. In Contacts Only mode, mutual authentication requires both parties to be in each other's contacts before identity is revealed. AirDrop transfers occur over an isolated peer-to-peer Wi-Fi network requiring no internet connection or access point association.",
+  "chapter" : "Network security",
+  "date" : "2026-12-12",
   "keywords" : [
-    "watchOS",
-    "secure boot",
-    "Secure Enclave",
-    "SSA",
-    "Bluetooth pairing"
+    "BLE discovery",
+    "contact hash",
+    "peer-to-peer Wi-Fi",
+    "TLS mutual auth",
+    "AirDrop"
   ],
-  "section" : "System security for watchOS"
+  "section" : "AirDrop security"
 }
