@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "AirDrop uses Bluetooth Low Energy for device discovery and peer-to-peer Wi-Fi for file transfer, with TLS providing mutual authentication and encryption for the data transfer channel. Discovery employs hash-based contact matching: devices advertise a hash of their phone number and email address, and a receiving device checks whether the sender's hash matches any of its contacts. In Contacts Only mode, mutual authentication requires both parties to be in each other's contacts before identity is revealed. AirDrop transfers occur over an isolated peer-to-peer Wi-Fi network requiring no internet connection or access point association.",
-      "chapter" : "Network security",
-      "date" : "2026-12-12",
-      "keywords" : [
-        "BLE discovery",
-        "contact hash",
-        "peer-to-peer Wi-Fi",
-        "TLS mutual auth",
-        "AirDrop"
-      ],
-      "section" : "AirDrop security"
-    },
-    {
       "blurb" : "ARKit enables augmented reality experiences using the device camera, motion sensors, and LiDAR scanner, with privacy protections enforced at the framework level. Camera access requires explicit user authorization through TCC, and raw camera frames are processed by a system-managed ARKit service rather than being directly exposed to third-party app code. World map data, scene geometry, and tracked feature points are processed and retained on-device with no automatic transmission to Apple or third-party servers. The face tracking API for TrueDepth camera data carries additional entitlement requirements, restricting access to approved use cases and preventing misuse for covert biometric identification.",
       "chapter" : "Developer kit security",
       "date" : "2026-12-13",
@@ -103,6 +90,19 @@
         "Boot ROM"
       ],
       "section" : "Hardware security overview"
+    },
+    {
+      "blurb" : "macOS combines its broad hardware support and flexible computing model with layered platform protections. Signed system volumes, System Integrity Protection, trust caches, secure boot, and code signing help establish and preserve the integrity of system software. Other controls protect peripheral processors, DMA-capable devices, firmware, and kernel extensions, while Rosetta 2 keeps translated Intel code tied to its original signed executable. These protections can be configured for specialised development and enterprise needs without removing the platform's underlying security model.",
+      "chapter" : "System security",
+      "date" : "2026-12-20",
+      "keywords" : [
+        "macOS",
+        "System Integrity Protection",
+        "trust cache",
+        "secure boot",
+        "Rosetta 2"
+      ],
+      "section" : "Overview of additional macOS system security capabilities"
     }
   ]
 }
