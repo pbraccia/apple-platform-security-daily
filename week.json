@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Digital signing and encryption underpin trust throughout Apple platforms. All executable code must be signed with a certificate issued by Apple through its developer program; the XNU kernel enforces code signing at execution time via AMFI. Firmware, OS images, and boot components use RSA or ECDSA signatures verified during the boot chain. For user data, S\/MIME support in Mail enables signed and encrypted email using standard PKI certificates. Apple enforces Certificate Transparency to detect misissued TLS certificates, and all App Store submissions are re-signed by Apple after notarization to provide an Apple-attested distribution chain.",
-      "chapter" : "Encryption and Data Protection",
-      "date" : "2026-12-14",
-      "keywords" : [
-        "code signing",
-        "ECDSA",
-        "S\/MIME",
-        "Certificate Transparency",
-        "notarization"
-      ],
-      "section" : "Digital signing and encryption"
-    },
-    {
       "blurb" : "Lockdown Mode is an extreme optional protection designed for individuals at heightened risk of sophisticated state-sponsored cyberattacks. When enabled, it dramatically reduces the attack surface by disabling most message attachment types and link previews, blocking FaceTime calls from unknown contacts, preventing wired connections to accessories when the device is locked, and disabling installation of configuration profiles. Web content is also restricted from executing complex JavaScript via the JIT compiler. Lockdown Mode trades functionality for the highest available attack-surface reduction on iPhone, iPad, and Mac.",
       "chapter" : "System security",
       "date" : "2026-12-15",
@@ -103,6 +90,19 @@
         "kernel"
       ],
       "section" : "Mac on-screen camera indicator light"
+    },
+    {
+      "blurb" : "Apple platforms support enterprise Single Sign-on through three complementary mechanisms. The Kerberos SSO extension integrates natively with Active Directory, obtaining TGTs using device certificates or user credentials and transparently presenting service tickets to Kerberos-protected resources. The Extensible SSO framework allows identity providers to deploy MDM-configured SSO extensions supporting SAML 2.0 and OpenID Connect for seamless authentication to web and native apps. Platform SSO on macOS binds local account authentication to enterprise identity provider credentials, with tokens issued by the IdP enabling unified corporate identity across all Mac sign-in contexts.",
+      "chapter" : "Network security",
+      "date" : "2026-12-22",
+      "keywords" : [
+        "Kerberos SSO",
+        "Extensible SSO",
+        "Platform SSO",
+        "SAML",
+        "OpenID Connect"
+      ],
+      "section" : "Single Sign-on security"
     }
   ]
 }
