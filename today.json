@@ -1,13 +1,13 @@
 {
-  "blurb" : "iOS, iPadOS, and visionOS apps run in a strictly enforced UNIX-level sandbox, with each app receiving a unique container directory inaccessible to other apps. The kernel enforces mandatory access control: apps must request user permission to access location, contacts, camera, microphone, and other sensitive resources through the TCC framework. Position-Independent Executable compilation, Automatic Reference Counting, and stack canaries reduce exploitability of memory corruption vulnerabilities. Dynamic library injection is prevented by the code signing requirement; the system linker loads only Apple-signed libraries or those explicitly included in the app bundle.",
-  "chapter" : "App security",
-  "date" : "2026-12-16",
+  "blurb" : "Apple platforms support enterprise Single Sign-on through three complementary mechanisms. The Kerberos SSO extension integrates natively with Active Directory, obtaining TGTs using device certificates or user credentials and transparently presenting service tickets to Kerberos-protected resources. The Extensible SSO framework allows identity providers to deploy MDM-configured SSO extensions supporting SAML 2.0 and OpenID Connect for seamless authentication to web and native apps. Platform SSO on macOS binds local account authentication to enterprise identity provider credentials, with tokens issued by the IdP enabling unified corporate identity across all Mac sign-in contexts.",
+  "chapter" : "Network security",
+  "date" : "2026-12-17",
   "keywords" : [
-    "app sandbox",
-    "TCC",
-    "PIE",
-    "ARC",
-    "container isolation"
+    "Kerberos SSO",
+    "Extensible SSO",
+    "Platform SSO",
+    "SAML",
+    "OpenID Connect"
   ],
-  "section" : "App security in iOS, iPadOS, and visionOS"
+  "section" : "Single Sign-on security"
 }
