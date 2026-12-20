@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple silicon integrates dedicated security hardware – including an AES cryptographic engine, Public Key Accelerator (PKA), True Random Number Generator (TRNG), and Secure Enclave – directly on the system-on-chip. Hardware security features such as memory encryption, secure Boot ROM, and device-unique UID keys are provisioned at manufacturing time and are permanently inaccessible to software. This silicon-rooted trust model ensures cryptographic operations and key material are physically isolated from the application processor, establishing the immutable foundation upon which all higher-level platform security protections are built.",
-  "chapter" : "Hardware security and biometrics",
-  "date" : "2026-12-19",
+  "blurb" : "macOS combines its broad hardware support and flexible computing model with layered platform protections. Signed system volumes, System Integrity Protection, trust caches, secure boot, and code signing help establish and preserve the integrity of system software. Other controls protect peripheral processors, DMA-capable devices, firmware, and kernel extensions, while Rosetta 2 keeps translated Intel code tied to its original signed executable. These protections can be configured for specialised development and enterprise needs without removing the platform's underlying security model.",
+  "chapter" : "System security",
+  "date" : "2026-12-20",
   "keywords" : [
-    "AES engine",
-    "PKA",
-    "TRNG",
-    "UID key",
-    "Boot ROM"
+    "macOS",
+    "System Integrity Protection",
+    "trust cache",
+    "secure boot",
+    "Rosetta 2"
   ],
-  "section" : "Hardware security overview"
+  "section" : "Overview of additional macOS system security capabilities"
 }

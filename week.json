@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "AirDrop uses Bluetooth Low Energy for device discovery and peer-to-peer Wi-Fi for file transfer, with TLS providing mutual authentication and encryption for the data transfer channel. Discovery employs hash-based contact matching: devices advertise a hash of their phone number and email address, and a receiving device checks whether the sender's hash matches any of its contacts. In Contacts Only mode, mutual authentication requires both parties to be in each other's contacts before identity is revealed. AirDrop transfers occur over an isolated peer-to-peer Wi-Fi network requiring no internet connection or access point association.",
-      "chapter" : "Network security",
-      "date" : "2026-12-18",
-      "keywords" : [
-        "BLE discovery",
-        "contact hash",
-        "peer-to-peer Wi-Fi",
-        "TLS mutual auth",
-        "AirDrop"
-      ],
-      "section" : "AirDrop security"
-    },
-    {
       "blurb" : "Apple silicon integrates dedicated security hardware – including an AES cryptographic engine, Public Key Accelerator (PKA), True Random Number Generator (TRNG), and Secure Enclave – directly on the system-on-chip. Hardware security features such as memory encryption, secure Boot ROM, and device-unique UID keys are provisioned at manufacturing time and are permanently inaccessible to software. This silicon-rooted trust model ensures cryptographic operations and key material are physically isolated from the application processor, establishing the immutable foundation upon which all higher-level platform security protections are built.",
       "chapter" : "Hardware security and biometrics",
       "date" : "2026-12-19",
@@ -103,6 +90,19 @@
         "contact verification"
       ],
       "section" : "Wi-Fi password sharing security"
+    },
+    {
+      "blurb" : "WidgetKit enables app widgets and Apple Watch complications that may display sensitive information in prominent locations including the Lock Screen and Always On display. Developers apply Data Protection entitlements to widget extensions – using NSFileProtectionComplete or NSFileProtectionCompleteUnlessOpen – causing WidgetKit to render placeholder content instead of actual data when the device is locked. Users can independently configure Lock Screen widget visibility in Settings. On Apple Watch, Hide Sensitive Complications globally redacts complication data during Always On mode. Developers must implement the redacted(reason:) callback to supply appropriate placeholder views for privacy-sensitive widget content.",
+      "chapter" : "Developer kit security",
+      "date" : "2026-12-26",
+      "keywords" : [
+        "NSFileProtectionComplete",
+        "Lock Screen widget",
+        "Always On",
+        "redacted callback",
+        "Data Protection entitlement"
+      ],
+      "section" : "WidgetKit security"
     }
   ]
 }
