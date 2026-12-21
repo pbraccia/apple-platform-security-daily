@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Apple silicon integrates dedicated security hardware – including an AES cryptographic engine, Public Key Accelerator (PKA), True Random Number Generator (TRNG), and Secure Enclave – directly on the system-on-chip. Hardware security features such as memory encryption, secure Boot ROM, and device-unique UID keys are provisioned at manufacturing time and are permanently inaccessible to software. This silicon-rooted trust model ensures cryptographic operations and key material are physically isolated from the application processor, establishing the immutable foundation upon which all higher-level platform security protections are built.",
-      "chapter" : "Hardware security and biometrics",
-      "date" : "2026-12-19",
-      "keywords" : [
-        "AES engine",
-        "PKA",
-        "TRNG",
-        "UID key",
-        "Boot ROM"
-      ],
-      "section" : "Hardware security overview"
-    },
-    {
       "blurb" : "macOS combines its broad hardware support and flexible computing model with layered platform protections. Signed system volumes, System Integrity Protection, trust caches, secure boot, and code signing help establish and preserve the integrity of system software. Other controls protect peripheral processors, DMA-capable devices, firmware, and kernel extensions, while Rosetta 2 keeps translated Intel code tied to its original signed executable. These protections can be configured for specialised development and enterprise needs without removing the platform's underlying security model.",
       "chapter" : "System security",
       "date" : "2026-12-20",
@@ -103,6 +90,19 @@
         "Data Protection entitlement"
       ],
       "section" : "WidgetKit security"
+    },
+    {
+      "blurb" : "Apple platforms use a hardware True Random Number Generator (TRNG) integrated into the Secure Enclave as the root entropy source. The operating system's \/dev\/random kernel interface seeds its internal CSPRNG with TRNG output, combined with additional entropy from interrupt timing, device sensor data, and other environmental sources. This cryptographically secure random output is used for generating encryption keys, authentication protocol nonces, ASLR address space randomization, unique identifiers, and all other cryptographic operations requiring high-quality unpredictable values across every Apple platform.",
+      "chapter" : "System security",
+      "date" : "2026-12-27",
+      "keywords" : [
+        "TRNG",
+        "CSPRNG",
+        "Fortuna",
+        "entropy",
+        "\/dev\/random"
+      ],
+      "section" : "Random number generation"
     }
   ]
 }

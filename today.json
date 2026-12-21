@@ -1,13 +1,13 @@
 {
-  "blurb" : "macOS combines its broad hardware support and flexible computing model with layered platform protections. Signed system volumes, System Integrity Protection, trust caches, secure boot, and code signing help establish and preserve the integrity of system software. Other controls protect peripheral processors, DMA-capable devices, firmware, and kernel extensions, while Rosetta 2 keeps translated Intel code tied to its original signed executable. These protections can be configured for specialised development and enterprise needs without removing the platform's underlying security model.",
-  "chapter" : "System security",
-  "date" : "2026-12-20",
+  "blurb" : "MacBook Neo combines system software and dedicated silicon elements within A18 Pro to provide additional security for the camera feed. The architecture is designed to prevent any untrusted software – even with root or kernel privileges in macOS – from engaging the camera without also visibly lighting the on-screen camera indicator light.",
+  "chapter" : "Hardware security and biometrics",
+  "date" : "2026-12-21",
   "keywords" : [
-    "macOS",
-    "System Integrity Protection",
-    "trust cache",
-    "secure boot",
-    "Rosetta 2"
+    "camera",
+    "indicator light",
+    "silicon",
+    "privacy",
+    "kernel"
   ],
-  "section" : "Overview of additional macOS system security capabilities"
+  "section" : "Mac on-screen camera indicator light"
 }
