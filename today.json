@@ -1,13 +1,13 @@
 {
-  "blurb" : "MacBook Neo combines system software and dedicated silicon elements within A18 Pro to provide additional security for the camera feed. The architecture is designed to prevent any untrusted software – even with root or kernel privileges in macOS – from engaging the camera without also visibly lighting the on-screen camera indicator light.",
-  "chapter" : "Hardware security and biometrics",
-  "date" : "2026-12-21",
+  "blurb" : "Apple Pay is designed so a device, merchant, and payment network can complete a transaction without exposing a customer's card number to the merchant. The Secure Element stores payment credentials and creates payment-specific cryptograms, while Face ID, Touch ID, Optic ID, or a passcode authorises use when required. Device account numbers, tokenisation, and transaction-specific security values help limit the value of intercepted payment data. Tap to Pay on iPhone extends this model to contactless acceptance using the iPhone's built-in NFC capabilities.",
+  "chapter" : "Services security",
+  "date" : "2026-12-23",
   "keywords" : [
-    "camera",
-    "indicator light",
-    "silicon",
-    "privacy",
-    "kernel"
+    "Apple Pay",
+    "Secure Element",
+    "tokenisation",
+    "NFC",
+    "Tap to Pay"
   ],
-  "section" : "Mac on-screen camera indicator light"
+  "section" : "Apple Pay"
 }

@@ -1,32 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "macOS combines its broad hardware support and flexible computing model with layered platform protections. Signed system volumes, System Integrity Protection, trust caches, secure boot, and code signing help establish and preserve the integrity of system software. Other controls protect peripheral processors, DMA-capable devices, firmware, and kernel extensions, while Rosetta 2 keeps translated Intel code tied to its original signed executable. These protections can be configured for specialised development and enterprise needs without removing the platform's underlying security model.",
-      "chapter" : "System security",
-      "date" : "2026-12-20",
-      "keywords" : [
-        "macOS",
-        "System Integrity Protection",
-        "trust cache",
-        "secure boot",
-        "Rosetta 2"
-      ],
-      "section" : "Overview of additional macOS system security capabilities"
-    },
-    {
-      "blurb" : "MacBook Neo combines system software and dedicated silicon elements within A18 Pro to provide additional security for the camera feed. The architecture is designed to prevent any untrusted software – even with root or kernel privileges in macOS – from engaging the camera without also visibly lighting the on-screen camera indicator light.",
-      "chapter" : "Hardware security and biometrics",
-      "date" : "2026-12-21",
-      "keywords" : [
-        "camera",
-        "indicator light",
-        "silicon",
-        "privacy",
-        "kernel"
-      ],
-      "section" : "Mac on-screen camera indicator light"
-    },
-    {
       "blurb" : "Apple platforms support enterprise Single Sign-on through three complementary mechanisms. The Kerberos SSO extension integrates natively with Active Directory, obtaining TGTs using device certificates or user credentials and transparently presenting service tickets to Kerberos-protected resources. The Extensible SSO framework allows identity providers to deploy MDM-configured SSO extensions supporting SAML 2.0 and OpenID Connect for seamless authentication to web and native apps. Platform SSO on macOS binds local account authentication to enterprise identity provider credentials, with tokens issued by the IdP enabling unified corporate identity across all Mac sign-in contexts.",
       "chapter" : "Network security",
       "date" : "2026-12-22",
@@ -103,6 +77,32 @@
         "\/dev\/random"
       ],
       "section" : "Random number generation"
+    },
+    {
+      "blurb" : "iOS, iPadOS, and visionOS apps run in a strictly enforced UNIX-level sandbox, with each app receiving a unique container directory inaccessible to other apps. The kernel enforces mandatory access control: apps must request user permission to access location, contacts, camera, microphone, and other sensitive resources through the TCC framework. Position-Independent Executable compilation, Automatic Reference Counting, and stack canaries reduce exploitability of memory corruption vulnerabilities. Dynamic library injection is prevented by the code signing requirement; the system linker loads only Apple-signed libraries or those explicitly included in the app bundle.",
+      "chapter" : "App security",
+      "date" : "2026-12-28",
+      "keywords" : [
+        "app sandbox",
+        "TCC",
+        "PIE",
+        "ARC",
+        "container isolation"
+      ],
+      "section" : "App security in iOS, iPadOS, and visionOS"
+    },
+    {
+      "blurb" : "Apple platforms support enterprise-grade VPN through IKEv2\/IPsec and TLS-based protocols via the Network Extension framework, with legacy L2TP\/IPsec compatibility for older infrastructure. Per-app VPN routes only specific app traffic through the corporate tunnel, reducing unnecessary network overhead while allowing personal apps to access the internet directly. Always On VPN, configured via MDM, maintains a permanent tunnel to corporate infrastructure reconnecting transparently after network changes without user interaction. VPN configurations and credentials are stored in the device Keychain and delivered in CMS-encrypted MDM payloads, preventing credential exposure during provisioning.",
+      "chapter" : "Network security",
+      "date" : "2026-12-29",
+      "keywords" : [
+        "IKEv2\/IPsec",
+        "per-app VPN",
+        "Always On VPN",
+        "Network Extension",
+        "MDM provisioning"
+      ],
+      "section" : "VPN security"
     }
   ]
 }
