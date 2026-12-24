@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Apple platforms support enterprise Single Sign-on through three complementary mechanisms. The Kerberos SSO extension integrates natively with Active Directory, obtaining TGTs using device certificates or user credentials and transparently presenting service tickets to Kerberos-protected resources. The Extensible SSO framework allows identity providers to deploy MDM-configured SSO extensions supporting SAML 2.0 and OpenID Connect for seamless authentication to web and native apps. Platform SSO on macOS binds local account authentication to enterprise identity provider credentials, with tokens issued by the IdP enabling unified corporate identity across all Mac sign-in contexts.",
-      "chapter" : "Network security",
-      "date" : "2026-12-22",
-      "keywords" : [
-        "Kerberos SSO",
-        "Extensible SSO",
-        "Platform SSO",
-        "SAML",
-        "OpenID Connect"
-      ],
-      "section" : "Single Sign-on security"
-    },
-    {
       "blurb" : "Apple Pay is designed so a device, merchant, and payment network can complete a transaction without exposing a customer's card number to the merchant. The Secure Element stores payment credentials and creates payment-specific cryptograms, while Face ID, Touch ID, Optic ID, or a passcode authorises use when required. Device account numbers, tokenisation, and transaction-specific security values help limit the value of intercepted payment data. Tap to Pay on iPhone extends this model to contactless acceptance using the iPhone's built-in NFC capabilities.",
       "chapter" : "Services security",
       "date" : "2026-12-23",
@@ -103,6 +90,19 @@
         "MDM provisioning"
       ],
       "section" : "VPN security"
+    },
+    {
+      "blurb" : "Apple's Encryption and Data Protection framework provides hardware-accelerated AES-256 encryption for all data stored on devices. Every file on NAND storage is encrypted using a unique per-file key, which is itself wrapped by a class key derived from the device UID and – for sensitive classes – the user's passcode. This key hierarchy, maintained in keybags, enables instantaneous crypto-erase by discarding the media key, and protects data when the device is locked by making class keys unavailable without passcode or biometric authentication. The Secure Enclave manages the entire key hierarchy, ensuring the OS and apps cannot access raw cryptographic material.",
+      "chapter" : "Encryption and Data Protection",
+      "date" : "2026-12-30",
+      "keywords" : [
+        "per-file key",
+        "class key",
+        "keybag",
+        "AES-256",
+        "crypto-erase"
+      ],
+      "section" : "Encryption and Data Protection overview"
     }
   ]
 }
