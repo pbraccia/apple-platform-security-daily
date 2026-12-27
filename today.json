@@ -1,13 +1,13 @@
 {
-  "blurb" : "WidgetKit enables app widgets and Apple Watch complications that may display sensitive information in prominent locations including the Lock Screen and Always On display. Developers apply Data Protection entitlements to widget extensions – using NSFileProtectionComplete or NSFileProtectionCompleteUnlessOpen – causing WidgetKit to render placeholder content instead of actual data when the device is locked. Users can independently configure Lock Screen widget visibility in Settings. On Apple Watch, Hide Sensitive Complications globally redacts complication data during Always On mode. Developers must implement the redacted(reason:) callback to supply appropriate placeholder views for privacy-sensitive widget content.",
-  "chapter" : "Developer kit security",
-  "date" : "2026-12-26",
+  "blurb" : "Apple platforms use a hardware True Random Number Generator (TRNG) integrated into the Secure Enclave as the root entropy source. The operating system's \/dev\/random kernel interface seeds its internal CSPRNG with TRNG output, combined with additional entropy from interrupt timing, device sensor data, and other environmental sources. This cryptographically secure random output is used for generating encryption keys, authentication protocol nonces, ASLR address space randomization, unique identifiers, and all other cryptographic operations requiring high-quality unpredictable values across every Apple platform.",
+  "chapter" : "System security",
+  "date" : "2026-12-27",
   "keywords" : [
-    "NSFileProtectionComplete",
-    "Lock Screen widget",
-    "Always On",
-    "redacted callback",
-    "Data Protection entitlement"
+    "TRNG",
+    "CSPRNG",
+    "Fortuna",
+    "entropy",
+    "\/dev\/random"
   ],
-  "section" : "WidgetKit security"
+  "section" : "Random number generation"
 }

@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Wi-Fi password sharing securely transmits a Wi-Fi network password from one Apple device to another belonging to a contact in the user's address book. The process uses Bluetooth Low Energy for proximity detection and the Apple Identity Service to verify that the requesting device belongs to a known contact. The password is transmitted through an end-to-end encrypted iCloud channel between the two devices, not over the local Wi-Fi network or Bluetooth radio. No Wi-Fi password data is processed by Apple servers – the transaction is peer-to-peer through iCloud's end-to-end encrypted infrastructure, verified via IDS key exchange.",
-      "chapter" : "Network security",
-      "date" : "2026-12-25",
-      "keywords" : [
-        "IDS verification",
-        "BLE proximity",
-        "iCloud E2E",
-        "password sharing",
-        "contact verification"
-      ],
-      "section" : "Wi-Fi password sharing security"
-    },
-    {
       "blurb" : "WidgetKit enables app widgets and Apple Watch complications that may display sensitive information in prominent locations including the Lock Screen and Always On display. Developers apply Data Protection entitlements to widget extensions – using NSFileProtectionComplete or NSFileProtectionCompleteUnlessOpen – causing WidgetKit to render placeholder content instead of actual data when the device is locked. Users can independently configure Lock Screen widget visibility in Settings. On Apple Watch, Hide Sensitive Complications globally redacts complication data during Always On mode. Developers must implement the redacted(reason:) callback to supply appropriate placeholder views for privacy-sensitive widget content.",
       "chapter" : "Developer kit security",
       "date" : "2026-12-26",
@@ -103,6 +90,19 @@
         "iMessage"
       ],
       "section" : "Quantum-secure cryptography with Apple devices"
+    },
+    {
+      "blurb" : "Apple's Secure Software Authorization (SSA) prevents unauthorized or downgraded firmware from running. When updating, the device submits cryptographic measurements of the software to install plus its unique ECID to Apple's authorization servers. Apple signs only the specific software bundle for that specific device, returning a personalized ticket. Because each authorization is device-specific and version-specific, it is cryptographically impossible to replay an authorization from a different device or reinstall an older, potentially vulnerable OS version after Apple has stopped signing it.",
+      "chapter" : "System security",
+      "date" : "2027-01-02",
+      "keywords" : [
+        "SSA",
+        "ECID",
+        "personalized ticket",
+        "anti-downgrade",
+        "OTA update"
+      ],
+      "section" : "Secure software updates"
     }
   ]
 }
