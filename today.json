@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple platforms use a hardware True Random Number Generator (TRNG) integrated into the Secure Enclave as the root entropy source. The operating system's \/dev\/random kernel interface seeds its internal CSPRNG with TRNG output, combined with additional entropy from interrupt timing, device sensor data, and other environmental sources. This cryptographically secure random output is used for generating encryption keys, authentication protocol nonces, ASLR address space randomization, unique identifiers, and all other cryptographic operations requiring high-quality unpredictable values across every Apple platform.",
-  "chapter" : "System security",
-  "date" : "2026-12-27",
+  "blurb" : "iOS, iPadOS, and visionOS apps run in a strictly enforced UNIX-level sandbox, with each app receiving a unique container directory inaccessible to other apps. The kernel enforces mandatory access control: apps must request user permission to access location, contacts, camera, microphone, and other sensitive resources through the TCC framework. Position-Independent Executable compilation, Automatic Reference Counting, and stack canaries reduce exploitability of memory corruption vulnerabilities. Dynamic library injection is prevented by the code signing requirement; the system linker loads only Apple-signed libraries or those explicitly included in the app bundle.",
+  "chapter" : "App security",
+  "date" : "2026-12-28",
   "keywords" : [
-    "TRNG",
-    "CSPRNG",
-    "Fortuna",
-    "entropy",
-    "\/dev\/random"
+    "app sandbox",
+    "TCC",
+    "PIE",
+    "ARC",
+    "container isolation"
   ],
-  "section" : "Random number generation"
+  "section" : "App security in iOS, iPadOS, and visionOS"
 }
