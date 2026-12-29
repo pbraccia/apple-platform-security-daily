@@ -1,13 +1,13 @@
 {
-  "blurb" : "iOS, iPadOS, and visionOS apps run in a strictly enforced UNIX-level sandbox, with each app receiving a unique container directory inaccessible to other apps. The kernel enforces mandatory access control: apps must request user permission to access location, contacts, camera, microphone, and other sensitive resources through the TCC framework. Position-Independent Executable compilation, Automatic Reference Counting, and stack canaries reduce exploitability of memory corruption vulnerabilities. Dynamic library injection is prevented by the code signing requirement; the system linker loads only Apple-signed libraries or those explicitly included in the app bundle.",
-  "chapter" : "App security",
-  "date" : "2026-12-28",
+  "blurb" : "Apple platforms support enterprise-grade VPN through IKEv2\/IPsec and TLS-based protocols via the Network Extension framework, with legacy L2TP\/IPsec compatibility for older infrastructure. Per-app VPN routes only specific app traffic through the corporate tunnel, reducing unnecessary network overhead while allowing personal apps to access the internet directly. Always On VPN, configured via MDM, maintains a permanent tunnel to corporate infrastructure reconnecting transparently after network changes without user interaction. VPN configurations and credentials are stored in the device Keychain and delivered in CMS-encrypted MDM payloads, preventing credential exposure during provisioning.",
+  "chapter" : "Network security",
+  "date" : "2026-12-29",
   "keywords" : [
-    "app sandbox",
-    "TCC",
-    "PIE",
-    "ARC",
-    "container isolation"
+    "IKEv2\/IPsec",
+    "per-app VPN",
+    "Always On VPN",
+    "Network Extension",
+    "MDM provisioning"
   ],
-  "section" : "App security in iOS, iPadOS, and visionOS"
+  "section" : "VPN security"
 }

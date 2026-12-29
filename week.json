@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Apple platforms use a hardware True Random Number Generator (TRNG) integrated into the Secure Enclave as the root entropy source. The operating system's \/dev\/random kernel interface seeds its internal CSPRNG with TRNG output, combined with additional entropy from interrupt timing, device sensor data, and other environmental sources. This cryptographically secure random output is used for generating encryption keys, authentication protocol nonces, ASLR address space randomization, unique identifiers, and all other cryptographic operations requiring high-quality unpredictable values across every Apple platform.",
-      "chapter" : "System security",
-      "date" : "2026-12-27",
-      "keywords" : [
-        "TRNG",
-        "CSPRNG",
-        "Fortuna",
-        "entropy",
-        "\/dev\/random"
-      ],
-      "section" : "Random number generation"
-    },
-    {
       "blurb" : "iOS, iPadOS, and visionOS apps run in a strictly enforced UNIX-level sandbox, with each app receiving a unique container directory inaccessible to other apps. The kernel enforces mandatory access control: apps must request user permission to access location, contacts, camera, microphone, and other sensitive resources through the TCC framework. Position-Independent Executable compilation, Automatic Reference Counting, and stack canaries reduce exploitability of memory corruption vulnerabilities. Dynamic library injection is prevented by the code signing requirement; the system linker loads only Apple-signed libraries or those explicitly included in the app bundle.",
       "chapter" : "App security",
       "date" : "2026-12-28",
@@ -103,6 +90,19 @@
         "car key"
       ],
       "section" : "Ultra Wideband security in iOS"
+    },
+    {
+      "blurb" : "The NFC & SE Platform allows developers to deploy custom Secure Element applets for NFC-based transactions, with a mandatory security review pipeline before device deployment. Applets must pass evaluation by an accredited third-party security laboratory and Apple review before being signed and hosted for installation. Each applet is installed in an isolated Security Domain preventing inter-applet data access. Transaction authorization requires biometric or passcode authentication gated through the Secure Enclave, with transaction data routed exclusively through the NFC controller to the Secure Element – never exposed to the application processor or iOS.",
+      "chapter" : "Developer kit security",
+      "date" : "2027-01-04",
+      "keywords" : [
+        "Secure Element",
+        "applet",
+        "Security Domain",
+        "NFC controller",
+        "transaction authorization"
+      ],
+      "section" : "NFC & SE Platform security"
     }
   ]
 }
