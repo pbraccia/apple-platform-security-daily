@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple platforms support enterprise-grade VPN through IKEv2\/IPsec and TLS-based protocols via the Network Extension framework, with legacy L2TP\/IPsec compatibility for older infrastructure. Per-app VPN routes only specific app traffic through the corporate tunnel, reducing unnecessary network overhead while allowing personal apps to access the internet directly. Always On VPN, configured via MDM, maintains a permanent tunnel to corporate infrastructure reconnecting transparently after network changes without user interaction. VPN configurations and credentials are stored in the device Keychain and delivered in CMS-encrypted MDM payloads, preventing credential exposure during provisioning.",
-  "chapter" : "Network security",
-  "date" : "2026-12-29",
+  "blurb" : "Apple's Encryption and Data Protection framework provides hardware-accelerated AES-256 encryption for all data stored on devices. Every file on NAND storage is encrypted using a unique per-file key, which is itself wrapped by a class key derived from the device UID and – for sensitive classes – the user's passcode. This key hierarchy, maintained in keybags, enables instantaneous crypto-erase by discarding the media key, and protects data when the device is locked by making class keys unavailable without passcode or biometric authentication. The Secure Enclave manages the entire key hierarchy, ensuring the OS and apps cannot access raw cryptographic material.",
+  "chapter" : "Encryption and Data Protection",
+  "date" : "2026-12-30",
   "keywords" : [
-    "IKEv2\/IPsec",
-    "per-app VPN",
-    "Always On VPN",
-    "Network Extension",
-    "MDM provisioning"
+    "per-file key",
+    "class key",
+    "keybag",
+    "AES-256",
+    "crypto-erase"
   ],
-  "section" : "VPN security"
+  "section" : "Encryption and Data Protection overview"
 }
