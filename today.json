@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple's Encryption and Data Protection framework provides hardware-accelerated AES-256 encryption for all data stored on devices. Every file on NAND storage is encrypted using a unique per-file key, which is itself wrapped by a class key derived from the device UID and – for sensitive classes – the user's passcode. This key hierarchy, maintained in keybags, enables instantaneous crypto-erase by discarding the media key, and protects data when the device is locked by making class keys unavailable without passcode or biometric authentication. The Secure Enclave manages the entire key hierarchy, ensuring the OS and apps cannot access raw cryptographic material.",
-  "chapter" : "Encryption and Data Protection",
-  "date" : "2026-12-30",
+  "blurb" : "Apple's Bluetooth implementation uses Secure Simple Pairing with ECDH P-256 for Classic Bluetooth, generating a link key used to derive AES-CCM session encryption and integrity-protection keys. Bluetooth Low Energy uses LE Secure Connections with P-256 ECDH and AES-CCM-128 for connection encryption. Cross-transport key derivation (CTKD) allows a single pairing ceremony to establish keys for both BR\/EDR and BLE transports. BLE devices use randomized advertising addresses rotating periodically to prevent passive tracking. Applications access Bluetooth only through Core Bluetooth, which restricts raw device identifier access and requires user authorization for background operation.",
+  "chapter" : "Network security",
+  "date" : "2026-12-31",
   "keywords" : [
-    "per-file key",
-    "class key",
-    "keybag",
-    "AES-256",
-    "crypto-erase"
+    "ECDH P-256",
+    "AES-CCM",
+    "LE Secure Connections",
+    "BLE address randomization",
+    "CTKD"
   ],
-  "section" : "Encryption and Data Protection overview"
+  "section" : "Bluetooth security"
 }
