@@ -1,19 +1,6 @@
 {
   "days" : [
     {
-      "blurb" : "Apple's Encryption and Data Protection framework provides hardware-accelerated AES-256 encryption for all data stored on devices. Every file on NAND storage is encrypted using a unique per-file key, which is itself wrapped by a class key derived from the device UID and – for sensitive classes – the user's passcode. This key hierarchy, maintained in keybags, enables instantaneous crypto-erase by discarding the media key, and protects data when the device is locked by making class keys unavailable without passcode or biometric authentication. The Secure Enclave manages the entire key hierarchy, ensuring the OS and apps cannot access raw cryptographic material.",
-      "chapter" : "Encryption and Data Protection",
-      "date" : "2026-12-30",
-      "keywords" : [
-        "per-file key",
-        "class key",
-        "keybag",
-        "AES-256",
-        "crypto-erase"
-      ],
-      "section" : "Encryption and Data Protection overview"
-    },
-    {
       "blurb" : "Apple's Bluetooth implementation uses Secure Simple Pairing with ECDH P-256 for Classic Bluetooth, generating a link key used to derive AES-CCM session encryption and integrity-protection keys. Bluetooth Low Energy uses LE Secure Connections with P-256 ECDH and AES-CCM-128 for connection encryption. Cross-transport key derivation (CTKD) allows a single pairing ceremony to establish keys for both BR\/EDR and BLE transports. BLE devices use randomized advertising addresses rotating periodically to prevent passive tracking. Applications access Bluetooth only through Core Bluetooth, which restricts raw device identifier access and requires user authorization for background operation.",
       "chapter" : "Network security",
       "date" : "2026-12-31",
@@ -103,6 +90,19 @@
         "CloudKit E2E"
       ],
       "section" : "HomeKit security"
+    },
+    {
+      "blurb" : "ReplayKit enables screen recording and live broadcasting by performing all capture operations within a privileged system daemon (replayd) running outside the host app's process. This architecture ensures recorded video and audio content is never directly accessible to the hosting application. User consent is collected via a system-presented permissions dialog before each recording session. Third-party broadcast services integrate through a two-process extension architecture – a UI extension for configuration and an upload extension for data handling – connected to the capture daemon via XPC, with video frames serialized as IOSurface objects to prevent raw buffer access across trust boundaries.",
+      "chapter" : "Developer kit security",
+      "date" : "2027-01-07",
+      "keywords" : [
+        "replayd",
+        "out-of-process capture",
+        "IOSurface",
+        "XPC",
+        "broadcast extension"
+      ],
+      "section" : "ReplayKit security"
     }
   ]
 }

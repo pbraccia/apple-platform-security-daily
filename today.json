@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple's Bluetooth implementation uses Secure Simple Pairing with ECDH P-256 for Classic Bluetooth, generating a link key used to derive AES-CCM session encryption and integrity-protection keys. Bluetooth Low Energy uses LE Secure Connections with P-256 ECDH and AES-CCM-128 for connection encryption. Cross-transport key derivation (CTKD) allows a single pairing ceremony to establish keys for both BR\/EDR and BLE transports. BLE devices use randomized advertising addresses rotating periodically to prevent passive tracking. Applications access Bluetooth only through Core Bluetooth, which restricts raw device identifier access and requires user authorization for background operation.",
-  "chapter" : "Network security",
-  "date" : "2026-12-31",
+  "blurb" : "Apple has deployed quantum-resistant cryptography in iMessage through the PQ3 protocol, combining classical elliptic-curve key agreement with ML-KEM (Module Lattice-based Key Encapsulation Mechanism), a NIST-standardized post-quantum algorithm. PQ3 provides Level 3 post-quantum security – the highest of any widely deployed messaging protocol – using HKDF-based ratcheting so future cryptographically-relevant quantum computers cannot retroactively decrypt past messages. The hybrid classical-plus-post-quantum approach ensures protection against both current classical cryptanalysis and anticipated future quantum attacks, with additional quantum-secure algorithms being progressively integrated into iCloud Keychain and other Apple security services.",
+  "chapter" : "Encryption and Data Protection",
+  "date" : "2027-01-01",
   "keywords" : [
-    "ECDH P-256",
-    "AES-CCM",
-    "LE Secure Connections",
-    "BLE address randomization",
-    "CTKD"
+    "PQ3",
+    "ML-KEM",
+    "post-quantum",
+    "HKDF ratchet",
+    "iMessage"
   ],
-  "section" : "Bluetooth security"
+  "section" : "Quantum-secure cryptography with Apple devices"
 }
