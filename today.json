@@ -1,13 +1,13 @@
 {
-  "blurb" : "Apple has deployed quantum-resistant cryptography in iMessage through the PQ3 protocol, combining classical elliptic-curve key agreement with ML-KEM (Module Lattice-based Key Encapsulation Mechanism), a NIST-standardized post-quantum algorithm. PQ3 provides Level 3 post-quantum security – the highest of any widely deployed messaging protocol – using HKDF-based ratcheting so future cryptographically-relevant quantum computers cannot retroactively decrypt past messages. The hybrid classical-plus-post-quantum approach ensures protection against both current classical cryptanalysis and anticipated future quantum attacks, with additional quantum-secure algorithms being progressively integrated into iCloud Keychain and other Apple security services.",
-  "chapter" : "Encryption and Data Protection",
-  "date" : "2027-01-01",
+  "blurb" : "Apple's Secure Software Authorization (SSA) prevents unauthorized or downgraded firmware from running. When updating, the device submits cryptographic measurements of the software to install plus its unique ECID to Apple's authorization servers. Apple signs only the specific software bundle for that specific device, returning a personalized ticket. Because each authorization is device-specific and version-specific, it is cryptographically impossible to replay an authorization from a different device or reinstall an older, potentially vulnerable OS version after Apple has stopped signing it.",
+  "chapter" : "System security",
+  "date" : "2027-01-02",
   "keywords" : [
-    "PQ3",
-    "ML-KEM",
-    "post-quantum",
-    "HKDF ratchet",
-    "iMessage"
+    "SSA",
+    "ECID",
+    "personalized ticket",
+    "anti-downgrade",
+    "OTA update"
   ],
-  "section" : "Quantum-secure cryptography with Apple devices"
+  "section" : "Secure software updates"
 }
